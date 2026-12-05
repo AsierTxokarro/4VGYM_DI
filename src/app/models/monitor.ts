@@ -1,4 +1,4 @@
-export interface Monitors {
+export interface Monitor {
     id: number;
     name: string;
     email: string;
