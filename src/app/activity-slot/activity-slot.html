@@ -1,0 +1,21 @@
+<div class="slot">
+  <div class="horas">
+    <span>{{ horaEmpieza() }}</span>
+    <span>{{ horaTermina() }}</span>
+  </div>
+
+  <div class="contenido">
+    @if (activity(); as act) {
+      <app-activity-card
+        [activity]="act"
+        (borrar)="borrar.emit($event)"
+        (editar)="editar.emit($event)"
+      />
+    } @else {
+      <div class="free">
+        <span>FREE</span>
+        <button (click)="anadir.emit()">+</button>
+      </div>
+    }
+  </div>
+</div>

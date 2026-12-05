@@ -1,0 +1,24 @@
+.slot {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.horas {
+  display: flex;
+  flex-direction: column;
+  width: 4rem;
+}
+
+.contenido {
+  flex: 1;
+}
+
+.free {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2e8b3d;
+  color: white;
+  min-height: 80px;
+}
