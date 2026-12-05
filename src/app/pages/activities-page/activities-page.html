@@ -1,0 +1,7 @@
+@if (activities().length > 0) {
+  <app-activity-card
+    [activity]="activities()[0]"
+    (borrar)="onBorrar($event)"
+    (editar)="onEditar($event)"
+  />
+}
