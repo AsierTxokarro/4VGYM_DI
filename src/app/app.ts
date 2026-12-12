@@ -2,9 +2,10 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
 import { Footer } from './footer/footer';
+import { ActivitiesPage } from './pages/activities-page/activities-page';
 
 @Component({
-  imports: [RouterOutlet, Header, Footer],
+  imports: [RouterOutlet, Header, Footer, ActivitiesPage],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',

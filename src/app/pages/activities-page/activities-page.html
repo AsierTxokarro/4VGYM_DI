@@ -1,7 +1,12 @@
-@if (activities().length > 0) {
-  <app-activity-card
-    [activity]="activities()[0]"
-    (borrar)="onBorrar($event)"
-    (editar)="onEditar($event)"
-  />
-}
+<app-activity-slot
+  horaEmpieza="10:00"
+  horaTermina="11:30"
+  [activity]="activities()[0]"
+  (borrar)="onBorrar($event)"
+  (editar)="onEditar($event)"
+/>
+
+<app-activity-slot
+  horaEmpieza="13:30"
+  horaTermina="15:00"
+/>

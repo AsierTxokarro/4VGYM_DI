@@ -2,9 +2,10 @@ import { Component, OnInit, signal } from '@angular/core';
 import { Activity } from '../../models/activity';
 import { ActivitiesService } from '../../services/activities-service';
 import { ActivityCard } from '../../activity-card/activity-card';
+import { ActivitySlot } from '../../activity-slot/activity-slot';
 
 @Component({
-  imports: [ActivityCard],
+  imports: [ActivityCard, ActivitySlot],
   selector: 'app-activities-page',
   styleUrl: './activities-page.scss',
   templateUrl: './activities-page.html',
@@ -35,4 +36,7 @@ export class ActivitiesPage implements OnInit{
       error: error => console.error('Error al borrar la actividad', error)
     });
   }
+  onEditar(activity: Activity) {
+  console.log('Editar', activity);
+}
 }

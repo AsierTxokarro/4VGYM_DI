@@ -3,7 +3,7 @@ import { Monitor } from "./monitor";
 
 export interface Activity {
     id: number;
-    "activity-type": ActivityTypes;
+    "activity_type": ActivityTypes;
     "monitors": Monitor[];
     "date_start": Date;
     "date_end": Date;
