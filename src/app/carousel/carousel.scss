@@ -1,0 +1,19 @@
+.carrusel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contenido {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+.carrusel button {
+  background: none;
+  border: none;
+  color: #d65a5a;
+  font-size: 2rem;
+  cursor: pointer;
+}

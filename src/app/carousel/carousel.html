@@ -1,0 +1,7 @@
+<div class="carrusel">
+  <button [disabled]="!puedeRetroceder()" (click)="mover.emit(inicio() - 1)">«</button>
+  <div class="contenido">
+    <ng-content />
+  </div>
+  <button [disabled]="!puedeAvanzar()" (click)="mover.emit(inicio() + 1)">»</button>
+</div>

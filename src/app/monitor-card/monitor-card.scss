@@ -1,0 +1,34 @@
+.card {
+  position: relative;
+  background: #d9d9d9;
+  padding: 2.5rem 1rem 1rem;
+  text-align: center;
+  flex: 1;
+  font-size: 0.8rem;
+}
+
+.card img {
+  width: 50px;
+}
+
+.card button {
+  position: absolute;
+  top: 0.5rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.card button img {
+  width: 18px;
+}
+
+.card button:first-child { left: 0.5rem; }   // papelera
+.card button:nth-child(2) { right: 0.5rem; } // lápiz
+
+.card > img {
+  display: block;
+  margin: 0 auto 0.5rem;
+  width: 60px;
+}

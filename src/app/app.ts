@@ -3,9 +3,10 @@ import { RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
 import { Footer } from './footer/footer';
 import { ActivitiesPage } from './pages/activities-page/activities-page';
+import { MonitorsPage } from './pages/monitors-page/monitors-page';
 
 @Component({
-  imports: [RouterOutlet, Header, Footer, ActivitiesPage],
+  imports: [RouterOutlet, Header, Footer, ActivitiesPage, MonitorsPage],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',

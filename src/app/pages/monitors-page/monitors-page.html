@@ -1,1 +1,19 @@
-<p>monitors-page works!</p>
+<div class="barra">
+  <app-search-bar (buscar)="onBuscar($event)" />
+  <button class="mas">+</button>
+</div>
+
+<app-carousel
+  [total]="filtrados().length"
+  [visibles]="visibles"
+  [inicio]="inicio()"
+  (mover)="onMover($event)"
+>
+  @for (m of visibleAhora(); track m.id) {
+    <app-monitor-card
+      [monitor]="m"
+      (borrar)="onBorrar($event)"
+      (editar)="onEditar($event)"
+    />
+  }
+</app-carousel>
