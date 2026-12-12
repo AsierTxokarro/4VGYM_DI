@@ -7,9 +7,10 @@ import { DateSelector } from '../../date-selector/date-selector';
 import { ActivityNew } from '../../models/activity-new';
 import { Modal } from '../../modal/modal';
 import { ActivityForm } from '../../activity-form/activity-form';
+import { ConfirmDialog } from '../../confirm-dialog/confirm-dialog';
 
 @Component({
-  imports: [ActivityCard, ActivitySlot, DateSelector, Modal, ActivityForm],
+  imports: [ActivityCard, ActivitySlot, DateSelector, Modal, ActivityForm, ConfirmDialog],
   selector: 'app-activities-page',
   styleUrl: './activities-page.scss',
   templateUrl: './activities-page.html',
@@ -18,6 +19,7 @@ export class ActivitiesPage implements OnInit{
 
   bloqueActual = signal<{ inicio: string; fin: string } | null>(null);
   editando = signal<Activity | null>(null);
+  porBorrar = signal<Activity | null>(null);
 
    readonly bloquesHoras = [
     {inicio: '10:00', fin:'11:30'},
@@ -25,7 +27,7 @@ export class ActivitiesPage implements OnInit{
     {inicio:'17:30', fin:'19:00'}
    ];
    activities = signal<Activity[]>([]);
-   fecha = signal(new Date(2026, 10, 27)); // temporal: el día de tus datos de prueba
+   fecha = signal(new Date());
 
   constructor(private activitiesService: ActivitiesService) { }
 
@@ -57,12 +59,22 @@ export class ActivitiesPage implements OnInit{
   return `${f.getFullYear()}-${mes}-${dia}`;
 }
 
-   onBorrar(activity: Activity) {
-    this.activitiesService.borrarActividad(activity.id).subscribe({
-      next: () => this.cargarActividades(),
-      error: error => console.error('Error al borrar la actividad', error)
-    });
-  }
+  onBorrar(activity: Activity) {
+  this.porBorrar.set(activity);   // solo abre el diálogo
+}
+
+confirmarBorrado() {
+  const a = this.porBorrar();
+  if (!a) return;
+
+  this.activitiesService.borrarActividad(a.id).subscribe({
+    next: () => {
+      this.porBorrar.set(null);
+      this.cargarActividades();
+    },
+    error: e => console.error('Error al borrar la actividad', e),
+  });
+}
   onAnadir(bloque: { inicio: string; fin: string }) {
   this.editando.set(null);
   this.bloqueActual.set(bloque);

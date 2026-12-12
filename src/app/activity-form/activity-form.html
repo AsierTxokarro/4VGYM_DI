@@ -9,12 +9,14 @@
   @for (seleccionado of monitorIds(); track $index) {
     <select #s (change)="elegirMonitor($index, +s.value)">
       <option value="" disabled [selected]="seleccionado === null">Monitor {{ $index + 1 }}</option>
-      @for (m of monitores(); track m.id) {
+      @for (m of disponibles($index); track m.id) {
         <option [value]="m.id" [selected]="m.id === seleccionado">{{ m.name }}</option>
       }
     </select>
   }
-
+@if (numMonitores() > monitores().length) {
+  <p>No hay monitores suficientes para esta actividad.</p>
+}
   <div class="botones">
     <button [disabled]="!valido()" (click)="onAceptar()">ACEPTAR</button>
     <button (click)="cancelar.emit()">CANCELAR</button>

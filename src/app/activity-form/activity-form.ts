@@ -60,6 +60,10 @@ export class ActivityForm implements OnInit {
     this.monitorIds.update(lista => lista.map((m, i) => (i === posicion ? id : m)));
   }
 
+  disponibles(posicion: number): Monitor[] {
+  const elegidos = this.monitorIds().filter((id, i) => i !== posicion && id !== null);
+  return this.monitores().filter(m => !elegidos.includes(m.id!));
+}
   onAceptar() {
     this.aceptar.emit({
       activity_type_id: this.tipoId()!,
