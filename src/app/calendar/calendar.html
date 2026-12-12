@@ -1,0 +1,22 @@
+<div class="calendario">
+  <div class="cabecera">
+    <button (click)="cambiarMes(-1)">←</button>
+    <span>{{ titulo() }}</span>
+    <button (click)="cambiarMes(1)">→</button>
+  </div>
+
+  <div class="rejilla">
+    @for (d of diasSemana; track $index) {
+      <span class="semana">{{ d }}</span>
+    }
+    @for (dia of dias(); track $index) {
+      <button
+        class="dia"
+        [class.fuera]="!dia.delMes"
+        [class.sel]="esSeleccionada(dia.fecha)"
+        (click)="elegir(dia)"
+      >{{ dia.fecha.getDate() }}</button>
+    }
+  </div>
+
+</div>

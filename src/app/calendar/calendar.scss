@@ -1,0 +1,58 @@
+:host {
+  display: block;
+}
+
+.calendario {
+  width: 260px;
+  box-sizing: border-box;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-size: 0.8rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.cabecera button {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  text-align: center;
+}
+
+.semana {
+  font-size: 0.65rem;
+  color: #888;
+}
+
+.dia {
+  background: none;
+  border: none;
+  padding: 0.35rem 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dia.fuera {
+  color: #bbb;
+}
+
+.dia.sel {
+  background: #0d6efd;
+  color: white;
+}

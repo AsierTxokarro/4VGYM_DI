@@ -1,7 +1,13 @@
+
+<div class="pagina">
+  <app-calendar [fecha]="fecha()" (fechaChange)="cambiarFecha($event)" />
+<div class="contenido">
 <app-date-selector
   [fecha]="fecha()"
   (fechaChange)="cambiarFecha($event)"
 />
+
+
 
 @for (bloque of bloquesHoras; track bloque.inicio) {
   <app-activity-slot
@@ -33,3 +39,5 @@
     (cancelar)="porBorrar.set(null)"
   />
 }
+</div>
+</div>

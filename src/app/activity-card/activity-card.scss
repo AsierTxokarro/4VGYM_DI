@@ -1,0 +1,55 @@
+:host {
+  display: block;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 90px;
+  padding: 0.5rem 3rem 0.5rem 1rem;
+  background: #d9d9d9;       /* gris de TODA la card */
+  border: none;
+  border-radius: 0;
+}
+
+.monitors {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.monitors > div {
+  text-align: center;
+}
+
+.monitors img {
+  width: 36px;
+}
+
+.monitors p {
+  margin: 0;
+  font-size: 0.7rem;
+  color: #d65a5a;
+}
+
+.card > p {
+  margin: 0 0 0 auto;        /* el tipo (texto) a la derecha */
+  font-size: 0.9rem;
+}
+
+.card > button {
+  position: absolute;
+  right: 0.6rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.card > button img {
+  width: 18px;
+}
+
+.card > button:nth-of-type(1) { top: 0.4rem; }
+.card > button:nth-of-type(2) { bottom: 0.4rem; }

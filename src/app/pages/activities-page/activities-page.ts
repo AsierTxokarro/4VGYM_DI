@@ -8,9 +8,10 @@ import { ActivityNew } from '../../models/activity-new';
 import { Modal } from '../../modal/modal';
 import { ActivityForm } from '../../activity-form/activity-form';
 import { ConfirmDialog } from '../../confirm-dialog/confirm-dialog';
+import { Calendar } from '../../calendar/calendar';
 
 @Component({
-  imports: [ActivityCard, ActivitySlot, DateSelector, Modal, ActivityForm, ConfirmDialog],
+  imports: [ActivitySlot, DateSelector, Modal, ActivityForm, ConfirmDialog, Calendar],
   selector: 'app-activities-page',
   styleUrl: './activities-page.scss',
   templateUrl: './activities-page.html',
