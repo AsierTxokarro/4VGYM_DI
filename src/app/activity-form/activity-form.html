@@ -1,0 +1,22 @@
+<div class="form">
+  <select #t (change)="elegirTipo(+t.value)">
+    <option value="" disabled [selected]="tipoId() === null">Tipo Actividad</option>
+    @for (tipo of tipos(); track tipo.id) {
+      <option [value]="tipo.id" [selected]="tipo.id === tipoId()">{{ tipo.name }}</option>
+    }
+  </select>
+
+  @for (seleccionado of monitorIds(); track $index) {
+    <select #s (change)="elegirMonitor($index, +s.value)">
+      <option value="" disabled [selected]="seleccionado === null">Monitor {{ $index + 1 }}</option>
+      @for (m of monitores(); track m.id) {
+        <option [value]="m.id" [selected]="m.id === seleccionado">{{ m.name }}</option>
+      }
+    </select>
+  }
+
+  <div class="botones">
+    <button [disabled]="!valido()" (click)="onAceptar()">ACEPTAR</button>
+    <button (click)="cancelar.emit()">CANCELAR</button>
+  </div>
+</div>

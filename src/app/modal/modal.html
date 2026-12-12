@@ -1,0 +1,5 @@
+<div class="fondo" (click)="cerrar.emit()">
+  <div class="ventana" (click)="$event.stopPropagation()">
+    <ng-content />
+  </div>
+</div>

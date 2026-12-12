@@ -1,0 +1,12 @@
+.fondo {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ventana {
+  background: white;
+  padding: 2rem;
+}

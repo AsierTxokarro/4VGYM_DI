@@ -18,10 +18,9 @@ export class MonitorsService {
         return this.http.post<Monitor>(MonitorsService.urlMonitors, monitor);
     }
 
-    listarMonitor(): Observable<HttpResponse<Monitor[]>> {
-        return this.http
-        .get<Monitor[]>(MonitorsService.urlMonitors, { observe: 'response' });
-    }
+    listarMonitor(): Observable<Monitor[]> {
+  return this.http.get<Monitor[]>(MonitorsService.urlMonitors);
+}
 
     editarMonitor(id: number, monitor: Monitor): Observable<Monitor> {
         return this.http

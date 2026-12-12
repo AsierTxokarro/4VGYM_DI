@@ -11,8 +11,8 @@ export class ActivityTypeService {
   changesOnContacts: Observable<any> = this.updateSubject.asObservable();
 
   constructor(private http: HttpClient) {}
-
-  listarTipoActividad(): Observable<HttpResponse<ActivityTypes[]>> {
-    return this.http.get<ActivityTypes[]>(ActivityTypeService.urlActivitieTypes, { observe: 'response' });
-  }
+  
+listarTipoActividad(): Observable<ActivityTypes[]> {
+  return this.http.get<ActivityTypes[]>(ActivityTypeService.urlActivitieTypes);
+}
 }

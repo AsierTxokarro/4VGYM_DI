@@ -10,5 +10,19 @@
     [activity]="actividadDe(bloque.inicio)"
     (borrar)="onBorrar($event)"
     (editar)="onEditar($event)"
+    (anadir)="onAnadir(bloque)"
   />
+}
+
+@if (bloqueActual(); as b) {
+  <app-modal (cerrar)="cerrarForm()">
+    <app-activity-form
+      [fecha]="fechaISO(fecha())"
+      [inicio]="b.inicio"
+      [fin]="b.fin"
+      [activity]="editando() ?? undefined"
+      (aceptar)="guardar($event)"
+      (cancelar)="cerrarForm()"
+    />
+  </app-modal>
 }

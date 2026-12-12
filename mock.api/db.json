@@ -1,8 +1,20 @@
 {
   "activity-types": [
-    { "id": 1, "name": "BodyPump", "number-monitors": 2 },
-    { "id": 2, "name": "Spinning", "number-monitors": 1 },
-    { "id": 3, "name": "Pilates", "number-monitors": 1 }
+    {
+      "id": 1,
+      "name": "BodyPump",
+      "number-monitors": 2
+    },
+    {
+      "id": 2,
+      "name": "Spinning",
+      "number-monitors": 1
+    },
+    {
+      "id": 3,
+      "name": "Pilates",
+      "number-monitors": 1
+    }
   ],
   "monitors": [
     {
@@ -30,22 +42,55 @@
   "activities": [
     {
       "id": 1,
-      "activity_type": { "id": 1, "name": "BodyPump", "number-monitors": 2 },
+      "activity_type": {
+        "id": 1,
+        "name": "BodyPump",
+        "number-monitors": 2
+      },
       "monitors": [
-        { "id": 1, "name": "Miguel Goyena", "email": "miguel@4vgym.com", "phone": "654767676", "photo": "https://i.pravatar.cc/200?img=12" },
-        { "id": 2, "name": "Ana Torres", "email": "ana@4vgym.com", "phone": "611222333", "photo": "https://i.pravatar.cc/200?img=5" }
+        {
+          "id": 1,
+          "name": "Miguel Goyena",
+          "email": "miguel@4vgym.com",
+          "phone": "654767676",
+          "photo": "https://i.pravatar.cc/200?img=12"
+        },
+        {
+          "id": 2,
+          "name": "Ana Torres",
+          "email": "ana@4vgym.com",
+          "phone": "611222333",
+          "photo": "https://i.pravatar.cc/200?img=5"
+        }
       ],
       "date_start": "2026-11-27T10:00:00",
       "date_end": "2026-11-27T11:30:00"
     },
     {
-  "id": 2,
-  "activity_type": { "id": 2, "name": "Spinning", "number-monitors": 1 },
-  "monitors": [
-    { "id": 3, "name": "Luis Pérez", "email": "luis@4vgym.com", "phone": "622333444", "photo": "https://i.pravatar.cc/200?img=8" }
-  ],
-  "date_start": "2026-11-27T17:30:00",
-  "date_end": "2026-11-27T19:00:00"
-}
+      "activity_type": {
+        "id": 1,
+        "name": "BodyPump",
+        "number-monitors": 2
+      },
+      "monitors": [
+        {
+          "id": 2,
+          "name": "Ana Torres",
+          "email": "ana@4vgym.com",
+          "phone": "611222333",
+          "photo": "https://i.pravatar.cc/200?img=5"
+        },
+        {
+          "id": 1,
+          "name": "Miguel Goyena",
+          "email": "miguel@4vgym.com",
+          "phone": "654767676",
+          "photo": "https://i.pravatar.cc/200?img=12"
+        }
+      ],
+      "date_start": "2026-11-27T17:30:00",
+      "date_end": "2026-11-27T19:00:00",
+      "id": 2
+    }
   ]
 }
