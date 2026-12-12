@@ -1,0 +1,12 @@
+<div class="form">
+  <img src="/img/ion_person.png" alt="foto" width="60">
+
+  <input #n placeholder="Nombre" [value]="name()" (input)="name.set(n.value)">
+  <input #e placeholder="Email" [value]="email()" (input)="email.set(e.value)">
+  <input #t placeholder="Teléfono" [value]="phone()" (input)="phone.set(t.value)">
+
+  <div class="botones">
+    <button [disabled]="!valido()" (click)="onAceptar()">ACEPTAR</button>
+    <button (click)="cancelar.emit()">CANCELAR</button>
+  </div>
+</div>

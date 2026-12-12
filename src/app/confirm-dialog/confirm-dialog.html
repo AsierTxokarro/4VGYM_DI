@@ -1,0 +1,9 @@
+<app-modal (cerrar)="cancelar.emit()">
+  <p>{{ mensaje() }}</p>
+  <div class="botones">
+    <button (click)="aceptar.emit()">ACEPTAR</button>
+    @if (mostrarCancelar()) {
+      <button (click)="cancelar.emit()">CANCELAR</button>
+    }
+  </div>
+</app-modal>

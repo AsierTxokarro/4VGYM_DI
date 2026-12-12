@@ -1,6 +1,6 @@
 <div class="barra">
   <app-search-bar (buscar)="onBuscar($event)" />
-  <button class="mas">+</button>
+  <button class="mas" (click)="onAnadir()">+</button>
 </div>
 
 <app-carousel
@@ -17,3 +17,30 @@
     />
   }
 </app-carousel>
+
+@if (formAbierto()) {
+  <app-modal (cerrar)="cerrarForm()">
+    <app-monitor-form
+      [monitor]="editando() ?? undefined"
+      (aceptar)="guardar($event)"
+      (cancelar)="cerrarForm()"
+    />
+  </app-modal>
+}
+
+@if (porBorrar(); as m) {
+  <app-confirm-dialog
+    [mensaje]="'¿Seguro que quieres borrar a ' + m.name + '?'"
+    (aceptar)="confirmarBorrado()"
+    (cancelar)="porBorrar.set(null)"
+  />
+}
+
+@if (aviso()) {
+  <app-confirm-dialog
+    mensaje="No se puede borrar: este monitor tiene actividades asignadas."
+    [mostrarCancelar]="false"
+    (aceptar)="aviso.set(false)"
+    (cancelar)="aviso.set(false)"
+  />
+}
