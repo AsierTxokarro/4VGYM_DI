@@ -37,6 +37,13 @@
       "phone": "634956243",
       "photo": "",
       "id": 3
+    },
+    {
+      "name": "Juan",
+      "email": "juan@gmail.com",
+      "phone": "634576875",
+      "photo": "",
+      "id": 4
     }
   ],
   "activities": [
@@ -119,11 +126,11 @@
       },
       "monitors": [
         {
-          "id": 1,
-          "name": "Miguel Goyena",
-          "email": "miguel@4vgym.com",
-          "phone": "654767676",
-          "photo": "https://i.pravatar.cc/200?img=12"
+          "name": "Juan",
+          "email": "juan@gmail.com",
+          "phone": "634576875",
+          "photo": "",
+          "id": 4
         },
         {
           "id": 2,

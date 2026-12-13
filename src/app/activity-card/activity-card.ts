@@ -1,4 +1,4 @@
-import { Component, input, output } from '@angular/core';
+import { Component, computed, input, output } from '@angular/core';
 import { Activity } from '../models/activity';
 
 
@@ -11,6 +11,16 @@ import { Activity } from '../models/activity';
 export class ActivityCard {
 
   activity = input.required<Activity>();
+
+  private readonly imagenes: Record<string, string> = {
+  bodypump: '/img/bodypump.png',
+  spinning: '/img/spinning.svg',
+  pilates: '/img/pilates.svg',
+};
+
+imagenTipo = computed(() =>
+  this.imagenes[this.activity().activity_type.name.toLowerCase()] ?? ''
+);
 
    borrar = output<Activity>();
    editar = output<Activity>();

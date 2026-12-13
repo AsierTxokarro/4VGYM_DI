@@ -1,19 +1,35 @@
+:host {
+  display: block;
+}
+
 .carrusel {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 2rem auto;
 }
 
 .contenido {
   display: flex;
-  gap: 1rem;
+  justify-content: center;
+  gap: 1.5rem;
   flex: 1;
+  min-width: 0;
 }
 
-.carrusel button {
+.carrusel > button {
+  flex: 0 0 auto;
   background: none;
   border: none;
   color: #d65a5a;
-  font-size: 2rem;
+  font-size: 2.5rem;
+  line-height: 1;
   cursor: pointer;
+}
+
+.carrusel > button:disabled {
+  opacity: 0.3;
+  cursor: default;
 }

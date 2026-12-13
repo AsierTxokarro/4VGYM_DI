@@ -1,15 +1,15 @@
-<div class="card">
+<div class="tarjeta">
 
   <div class="monitors">
     @for (m of activity().monitors; track m.id) {
       <div>
-        <span><img src="/img/ion_person.png" alt="person"></span>
+        <span><img src="/img/bi_person-fill.svg" alt="person"></span>
         <p>{{ m.name }}</p>
       </div>
     }
   </div>
 
-  <p>{{ activity().activity_type.name }}</p>
+  <img class="tipo" [src]="imagenTipo()" [alt]="activity().activity_type.name">
 
   <button (click)="borrar.emit(activity())"><img src="/img/ph_trash-fill.png" alt="borrar"></button>
   <button (click)="editar.emit(activity())"><img src="/img/ic_round-edit.png" alt="editar"></button>

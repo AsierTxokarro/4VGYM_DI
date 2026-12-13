@@ -1,14 +1,26 @@
+:host {
+  display: block;
+}
+
 .barra {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 2rem;
+  max-width: 800px;
+  margin: 1.5rem auto 0;
 }
-.barra app-search-bar { width: 50%; }
+
+.barra app-search-bar {
+  flex: 1;
+  max-width: 450px;
+}
+
 .mas {
   background: none;
   border: none;
   color: #d65a5a;
-  font-size: 3rem;
+  font-size: 3.5rem;
+  line-height: 1;
   cursor: pointer;
 }
