@@ -1,0 +1,38 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+select {
+  width: 80%;
+  padding: 0.5rem 0.8rem;
+  background: #d9d9d9;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.botones {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.botones button {
+  background: #d65a5a;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0.4rem 1.6rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.botones button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -5,8 +5,16 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  z-index: 100;
 }
+
 .ventana {
   background: white;
-  padding: 2rem;
+  width: 90%;
+  max-width: 420px;
+  min-height: 260px;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
